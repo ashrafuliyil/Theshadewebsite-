@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Shade Homestay — Wayanad, Kerala</title>
+  <meta name="description" content="A serene homestay nestled in the lush hills of Wayanad, Kerala. Perfect for families and groups up to 20 guests. Book your getaway today." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-icon">🌿</span>
+        <span>The Shade</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#rooms">Rooms</a></li>
+        <li><a href="#amenities">Amenities</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#experiences">Experiences</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact" class="nav-cta">Book Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════════════════════ -->
+  <section id="hero">
+    <div class="hero-slides">
+      <div class="hero-slide active" style="background-image:url('https://theshadestay.com/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-10.59.39-AM.jpeg')"></div>
+      <div class="hero-slide" style="background-image:url('https://theshadestay.com/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-10.59.43-AM.jpeg')"></div>
+      <div class="hero-slide" style="background-image:url('https://theshadestay.com/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-10.59.44-AM-1.jpeg')"></div>
+      <div class="hero-slide" style="background-image:url('https://theshadestay.com/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-10.59.49-AM-1-1.jpeg')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Wayanad · Kerala · India</p>
+      <h1 class="hero-title">The Shade<br /><em>Homestay</em></h1>
+      <p class="hero-subtitle">Your perfect getaway nestled in nature's lap</p>
+      <div class="hero-badges">
+        <span>🏡 Up to 20 Guests</span>
+        <span>🌿 3 Bedrooms</span>
+        <span>🍽️ Home-cooked Meals</span>
+      </div>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary">Reserve Your Stay</a>
+        <a href="#gallery" class="btn-ghost">Explore the Property</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <div class="scroll-dot"></div>
+      <span>Scroll to explore</span>
+    </div>
+    <div class="slide-dots" id="slideDots"></div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       STATS BAR
+  ═══════════════════════════════════════════════════════ -->
+  <section class="stats-bar">
+    <div class="stats-container">
+      <div class="stat">
+        <span class="stat-number">20</span>
+        <span class="stat-label">Max Guests</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-number">3</span>
+        <span class="stat-label">Bedrooms</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-number">4.9</span>
+        <span class="stat-label">Guest Rating</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-number">24/7</span>
+        <span class="stat-label">Support</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       ABOUT
+  ═══════════════════════════════════════════════════════ -->
+  <section id="about" class="section-about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images">
+          <div class="about-img-main">
+            <img src="https://theshadestay.com/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-10.59.40-AM.jpeg" alt="The Shade Homestay exterior" loading="lazy" />
+          </div>
+          <div class="about-img-secondary">
+            <img src="https://theshadestay.com/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-10.59.41-AM.jpeg" alt="The Shade Homestay interior" loading="lazy" />
+            <div class="about-highlight-card">
+              <span class="highlight-icon">🏡</span>
+              <strong>Private Villa</strong>
+              <p>Entire property exclusively yours</p>
+            </div>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="section-eyebrow">About The Shade</p>
+          <h2 class="section-title">A Sanctuary <em>Among the Hills</em> of Wayanad</h2>
+          <p class="about-body">
+            Nestled in the heart of Wayanad's emerald countryside, The Shade Homestay is where tranquility meets genuine Kerala hospitality. Our private villa sits in Valat, Mananthavady — a peaceful village surrounded by lush plantations, chirping birds, and the cool mountain air that makes every breath feel like a gift.
+          </p>
+          <p class="about-body">
+            Whether you're a family seeking a quiet retreat, a group of friends craving an adventure, or a couple celebrating a milestone — The Shade is your home away from home. With capacity for up to 20 guests, we are the perfect destination for meaningful gatherings.
+          </p>
+          <div class="about-features">
+            <div class="feature-tag">✓ Entire Villa — Just for You</div>
+            <div class="feature-tag">✓ Traditional Kerala Cuisine</div>
+            <div class="feature-tag">✓ Guided Nature Experiences</div>
+            <div class="feature-tag">✓ 25% Off for Honeymooners</div>
+          </div>
+          <a href="#contact" class="btn-primary">Plan Your Visit</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       ROOMS
+  ═══════════════════════════════════════════════════════ -->
+  <section id="rooms" class="section-rooms">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Accommodation</p>
+        <h2 class="section-title">Rest in <em>Comfort &amp; Style</em></h2>
+        <p class="section-desc">Three spacious bedrooms furnished with care, offering the perfect balance of rustic charm and modern comfort.</p>
+      </div>
+      <div class="rooms-grid">
+        <div class="room-card featured">
+          <div class="room-img-wrap">
+            <img src="https://theshadestay.com/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-10.59.46-AM.jpeg" alt="Master Bedroom" loading="lazy" />
+            <span class="room-badge">Most Popular</span>
+          </div>
+          <div class="room-info">
+            <h3>The Shade Villa</h3>
+            <p>Entire property — all 3 bedrooms, elegant halls, cozy dining area and lush garden. Designed for group stays with every luxury at hand.</p>
+            <ul class="room-perks">
+              <li>🛏 3 Bedrooms · Up to 20 Guests</li>
+              <li>🚿 Attached Bathrooms · Hot & Cold Water</li>
+              <li>📶 Free Wi-Fi · Power Backup</li>
+              <li>🍽 Home-cooked Kerala Meals</li>
+            </ul>
+            <a href="#contact" class="btn-outline">Check Availability</a>
+          </div>
+        </div>
+        <div class="room-side-cards">
+          <div class="room-card-sm">
+            <img src="https://theshadestay.com/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-10.59.46-AM-1-1.jpeg" alt="Dining Area" loading="lazy" />
+            <div>
+              <h4>Dining &amp; Hall</h4>
+              <p>Spacious common areas for your entire group to gather, dine, and create memories together.</p>
+            </div>
+          </div>
+          <div class="room-card-sm">
+            <img src="https://theshadestay.com/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-10.59.47-AM.jpeg" alt="Lush Lawn" loading="lazy" />
+            <div>
+              <h4>Garden &amp; Lawn</h4>
+              <p>A lush private lawn with hammocks, garden seating — perfect for morning tea and evening campfires.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       AMENITIES
+  ═══════════════════════════════════════════════════════ -->
+  <section id="amenities" class="section-amenities">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Amenities</p>
+        <h2 class="section-title">Everything You <em>Need &amp; More</em></h2>
+      </div>
+      <div class="amenities-grid">
+        <div class="amenity-card">
+          <div class="amenity-icon">🍳</div>
+          <h4>Kerala Home Cooking</h4>
+          <p>Authentic homemade Kerala-style meals including Puttu, Appam, Idiyappam and more — vegetarian &amp; non-veg.</p>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-icon">🔥</div>
+          <h4>Campfire &amp; BBQ</h4>
+          <p>Magical evenings around a campfire with barbecue setup available on request.</p>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-icon">📶</div>
+          <h4>Free Wi-Fi</h4>
+          <p>Stay connected with high-speed Wi-Fi throughout the property — work or share your memories in real time.</p>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-icon">🚗</div>
+          <h4>Free Parking</h4>
+          <p>Ample secure parking space on the premises for your entire group's vehicles.</p>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-icon">💡</div>
+          <h4>Power Backup</h4>
+          <p>Inverter backup ensures an uninterrupted, comfortable stay even during outages.</p>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-icon">🛡️</div>
+          <h4>Safety &amp; Security</h4>
+          <p>CCTV in common areas, fire extinguishers, first aid kit, and a doctor on call.</p>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-icon">🧹</div>
+          <h4>Housekeeping</h4>
+          <p>Daily housekeeping and sanitized premises for a clean, fresh experience every day.</p>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-icon">🐾</div>
+          <h4>Pet Friendly</h4>
+          <p>Bring your furry friends along! Pet accommodation is available on request.</p>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-icon">🧭</div>
+          <h4>Travel Assistance</h4>
+          <p>We help arrange jeep safaris, guided tours, and local transportation for your group.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       GALLERY
+  ═══════════════════════════════════════════════════════ -->
+  <section id="gallery" class="section-gallery">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Gallery</p>
+        <h2 class="section-title">A Glimpse of <em>Your Paradise</em></h2>
+      </div>
+    </div>
+    <div class="gallery-masonry">
+      <div class="gallery-item tall" data-index="0">
+        <img src="https://theshadestay.com/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-10.59.39-AM.jpeg" alt="The Shade Homestay" loading="lazy" />
+        <div class="gallery-overlay"><span>View</span></div>
+      </div>
+      <div class="gallery-item" data-index="1">
+        <img src="https://theshadestay.com/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-10.59.40-AM.jpeg" alt="The Shade Homestay" loading="lazy" />
+        <div class="gallery-overlay"><span>View</span></div>
+      </div>
+      <div class="gallery-item" data-index="2">
+        <img src="https://theshadestay.com/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-10.59.40-AM-1-1.jpeg" alt="The Shade Homestay" loading="lazy" />
+        <div class="gallery-overlay"><span>View</span></div>
+      </div>
+      <div class="gallery-item tall" data-index="3">
+        <img src="https://theshadestay.com/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-10.59.41-AM.jpeg" alt="The Shade Homestay" loading="lazy" />
+        <div class="gallery-overlay"><span>View</span></div>
+      </div>
+      <div class="gallery-item" data-index="4">
+        <img src="https://theshadestay.com/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-10.59.43-AM.jpeg" alt="The Shade Homestay" loading="lazy" />
+        <div class="gallery-overlay"><span>View</span></div>
+      </div>
+      <div class="gallery-item" data-index="5">
+        <img src="https://theshadestay.com/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-10.59.43-AM-1.jpeg" alt="The Shade Homestay" loading="lazy" />
+        <div class="gallery-overlay"><span>View</span></div>
+      </div>
+      <div class="gallery-item wide" data-index="6">
+        <img src="https://theshadestay.com/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-10.59.44-AM-1.jpeg" alt="The Shade Homestay" loading="lazy" />
+        <div class="gallery-overlay"><span>View</span></div>
+      </div>
+      <div class="gallery-item" data-index="7">
+        <img src="https://theshadestay.com/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-10.59.44-AM-2.jpeg" alt="The Shade Homestay" loading="lazy" />
+        <div class="gallery-overlay"><span>View</span></div>
+      </div>
+      <div class="gallery-item" data-index="8">
+        <img src="https://theshadestay.com/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-10.59.46-AM.jpeg" alt="The Shade Homestay" loading="lazy" />
+        <div class="gallery-overlay"><span>View</span></div>
+      </div>
+      <div class="gallery-item" data-index="9">
+        <img src="https://theshadestay.com/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-10.59.46-AM-1-1.jpeg" alt="The Shade Homestay" loading="lazy" />
+        <div class="gallery-overlay"><span>View</span></div>
+      </div>
+      <div class="gallery-item tall" data-index="10">
+        <img src="https://theshadestay.com/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-10.59.46-AM-2.jpeg" alt="The Shade Homestay" loading="lazy" />
+        <div class="gallery-overlay"><span>View</span></div>
+      </div>
+      <div class="gallery-item" data-index="11">
+        <img src="https://theshadestay.com/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-10.59.47-AM.jpeg" alt="The Shade Homestay" loading="lazy" />
+        <div class="gallery-overlay"><span>View</span></div>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+      <button class="lightbox-close" id="lightboxClose">&times;</button>
+      <button class="lightbox-prev" id="lightboxPrev">&#8592;</button>
+      <button class="lightbox-next" id="lightboxNext">&#8594;</button>
+      <div class="lightbox-img-wrap">
+        <img id="lightboxImg" src="" alt="Gallery image" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       EXPERIENCES
+  ═══════════════════════════════════════════════════════ -->
+  <section id="experiences" class="section-experiences">
+    <div class="exp-bg" style="background-image:url('https://theshadestay.com/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-10.59.51-AM-2.jpeg')"></div>
+    <div class="exp-overlay"></div>
+    <div class="container exp-content">
+      <div class="section-header light">
+        <p class="section-eyebrow">Experiences</p>
+        <h2 class="section-title">Discover <em>Wayanad's Soul</em></h2>
+        <p class="section-desc">Every visit to The Shade is a doorway into the rich culture, pristine nature, and living heritage of Kerala's highlands.</p>
+      </div>
+      <div class="exp-grid">
+        <div class="exp-card">
+          <div class="exp-icon">🌿</div>
+          <h4>Plantation Walks</h4>
+          <p>Guided walks through spice and tea plantations — learn about Kerala's farming heritage up close.</p>
+        </div>
+        <div class="exp-card">
+          <div class="exp-icon">🦜</div>
+          <h4>Bird Watching</h4>
+          <p>Wayanad is a haven for bird lovers — spot rare species in the forest trails near the homestay.</p>
+        </div>
+        <div class="exp-card">
+          <div class="exp-icon">🏕️</div>
+          <h4>Campfire Nights</h4>
+          <p>Gather under a starlit sky around a campfire — with storytelling, music and barbecue.</p>
+        </div>
+        <div class="exp-card">
+          <div class="exp-icon">🚙</div>
+          <h4>Jeep Safari</h4>
+          <p>Explore rugged trails and scenic viewpoints with an exhilarating jeep safari through the hills.</p>
+        </div>
+        <div class="exp-card">
+          <div class="exp-icon">🛕</div>
+          <h4>Tribal Cultural Tours</h4>
+          <p>A unique glimpse into the lives and traditions of Wayanad's indigenous tribal communities.</p>
+        </div>
+        <div class="exp-card">
+          <div class="exp-icon">🏞️</div>
+          <h4>Scenic Treks</h4>
+          <p>Nature trails and mountain treks to breathtaking viewpoints like Muneeshwaran Kunnu.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       NEARBY ATTRACTIONS
+  ═══════════════════════════════════════════════════════ -->
+  <section class="section-nearby">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Explore Around</p>
+        <h2 class="section-title">Nearby <em>Attractions</em></h2>
+      </div>
+      <div class="attractions-list">
+        <div class="attraction-item">
+          <div class="attraction-icon">🏔️</div>
+          <div class="attraction-info">
+            <h4>Muneeshwaran Kunnu View Point</h4>
+            <p>Panoramic hilltop views of the Wayanad landscape</p>
+          </div>
+          <span class="attraction-dist">8 km</span>
+        </div>
+        <div class="attraction-item">
+          <div class="attraction-icon">🛕</div>
+          <div class="attraction-info">
+            <h4>Kottiyoor Temple</h4>
+            <p>Ancient Shiva temple with spiritual significance</p>
+          </div>
+          <span class="attraction-dist">18 km</span>
+        </div>
+        <div class="attraction-item">
+          <div class="attraction-icon">🏝️</div>
+          <div class="attraction-info">
+            <h4>Kuruva Island</h4>
+            <p>A pristine river island teeming with biodiversity</p>
+          </div>
+          <span class="attraction-dist">35 km</span>
+        </div>
+        <div class="attraction-item">
+          <div class="attraction-icon">💧</div>
+          <div class="attraction-info">
+            <h4>Banasura Sagar Dam</h4>
+            <p>Asia's largest earthen dam — stunning reservoir views</p>
+          </div>
+          <span class="attraction-dist">42 km</span>
+        </div>
+        <div class="attraction-item">
+          <div class="attraction-icon">🌊</div>
+          <div class="attraction-info">
+            <h4>Iruppu Falls</h4>
+            <p>A sacred and scenic waterfall in dense forest</p>
+          </div>
+          <span class="attraction-dist">50 km</span>
+        </div>
+        <div class="attraction-item">
+          <div class="attraction-icon">🛕</div>
+          <div class="attraction-info">
+            <h4>Thirunelli Temple</h4>
+            <p>An ancient Vishnu temple in a spectacular forest setting</p>
+          </div>
+          <span class="attraction-dist">45 km</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       REVIEWS
+  ═══════════════════════════════════════════════════════ -->
+  <section id="reviews" class="section-reviews">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Guest Stories</p>
+        <h2 class="section-title">Loved by Many, <em>Trusted as the Best</em></h2>
+        <div class="rating-summary">
+          <div class="stars">★★★★★</div>
+          <span class="rating-num">4.9 / 5</span>
+          <span class="rating-platform">Based on Guest Reviews</span>
+        </div>
+      </div>
+      <div class="reviews-track-wrap">
+        <div class="reviews-track" id="reviewsTrack">
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"The perfect getaway spot! We stayed at the villa with our extended family, and it was absolutely amazing. The place is spacious, clean, and beautifully maintained. Waking up to the sound of birds and sipping tea in the lawn was pure bliss. The food was homely and delicious, and the peaceful environment made it a trip to remember. Can't wait to come back!"</p>
+            <div class="review-author">
+              <div class="review-avatar">P</div>
+              <div>
+                <strong>Priya Menon</strong>
+                <span>Bangalore</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Felt like a home in the hills. From the moment we arrived, everything felt so welcoming. The interiors are tasteful, and the whole property has a calming vibe. It's perfect for large groups — we were 18 people, and everyone had space to relax and enjoy. The hosts were helpful, and the location couldn't be better. Highly recommended for anyone visiting Wayanad!"</p>
+            <div class="review-author">
+              <div class="review-avatar">R</div>
+              <div>
+                <strong>Rohit Verma</strong>
+                <span>Hyderabad</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"An incredible experience from start to finish. The greenery surrounding the property is breathtaking and the staff goes above and beyond to make you feel at home. The campfire dinner under the stars was the highlight of our trip. Absolutely magical!"</p>
+            <div class="review-author">
+              <div class="review-avatar">A</div>
+              <div>
+                <strong>Anitha Krishnan</strong>
+                <span>Chennai</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"We celebrated our anniversary here and received the most thoughtful welcome. The 25% honeymoon discount was a lovely surprise. The villa itself is gorgeous — every corner is picture-perfect. The Kerala breakfast every morning was something we still dream about!"</p>
+            <div class="review-author">
+              <div class="review-avatar">S</div>
+              <div>
+                <strong>Sanjay &amp; Deepa</strong>
+                <span>Kochi</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Our corporate team outing here was a massive hit. 16 colleagues, plenty of space, delicious food, and the guided plantation walk was an eye-opener. The hosts arranged everything seamlessly. We'll definitely be back next year!"</p>
+            <div class="review-author">
+              <div class="review-avatar">M</div>
+              <div>
+                <strong>Mithun Raj</strong>
+                <span>Pune</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <div class="reviews-nav">
+        <button class="rev-btn" id="revPrev">&#8592;</button>
+        <div class="rev-dots" id="revDots"></div>
+        <button class="rev-btn" id="revNext">&#8594;</button>
+      </div>
+      <div class="reviews-cta">
+        <a href="https://www.google.com/maps/place/The+Shade+Homestay/@11.7786371,75.902695,17z" target="_blank" rel="noopener" class="btn-outline">Read All Reviews on Google</a>
+        <a href="https://www.airbnb.co.in/h/shade" target="_blank" rel="noopener" class="btn-outline">View on Airbnb</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       SPECIAL OFFER
+  ═══════════════════════════════════════════════════════ -->
+  <section class="section-offer">
+    <div class="container offer-inner">
+      <div class="offer-badge">Special Offer</div>
+      <h2>Honeymooners Get <em>25% Off</em></h2>
+      <p>Celebrating love? The Shade offers an exclusive 25% discount for honeymoon couples. Contact us to avail your special rate and let us make your celebration truly unforgettable.</p>
+      <a href="#contact" class="btn-primary">Claim Your Discount</a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       CONTACT
+  ═══════════════════════════════════════════════════════ -->
+  <section id="contact" class="section-contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <p class="section-eyebrow">Contact Us</p>
+        <h2 class="section-title">Let's Plan Your <em>Perfect Stay</em></h2>
+        <p class="contact-body">Reach out to us any time — we're available 24/7 to help you plan your getaway, check availability, or answer any questions.</p>
+
+        <div class="contact-details">
+          <div class="contact-item">
+            <div class="ci-icon">📍</div>
+            <div>
+              <strong>Address</strong>
+              <p>Valat, Mananthavady,<br />Kerala 670644, India</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">📞</div>
+            <div>
+              <strong>Phone (24/7)</strong>
+              <p><a href="tel:+918129600332">+91 8129 600332</a></p>
+              <p><a href="tel:+919544260681">+91 9544 260681</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">✉️</div>
+            <div>
+              <strong>Email</strong>
+              <p><a href="mailto:info@theshadestay.com">info@theshadestay.com</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">🌐</div>
+            <div>
+              <strong>Book Online</strong>
+              <p><a href="https://www.airbnb.co.in/h/shade" target="_blank" rel="noopener">Book via Airbnb</a></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-links">
+          <a href="https://www.facebook.com/profile.php?id=61578858511634" target="_blank" rel="noopener" class="social-btn" aria-label="Facebook">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/the_shade_homestay" target="_blank" rel="noopener" class="social-btn" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://wa.me/918129600332" target="_blank" rel="noopener" class="social-btn" aria-label="WhatsApp">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap">
+        <form class="contact-form" id="contactForm">
+          <h3>Send Us a Message</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">First Name</label>
+              <input type="text" id="fname" name="fname" placeholder="Your first name" required />
+            </div>
+            <div class="form-group">
+              <label for="lname">Last Name</label>
+              <input type="text" id="lname" name="lname" placeholder="Your last name" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="checkin">Check-in Date</label>
+              <input type="date" id="checkin" name="checkin" />
+            </div>
+            <div class="form-group">
+              <label for="checkout">Check-out Date</label>
+              <input type="date" id="checkout" name="checkout" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="guests">Number of Guests</label>
+            <select id="guests" name="guests">
+              <option value="">Select guests</option>
+              <option>1 – 5 Guests</option>
+              <option>6 – 10 Guests</option>
+              <option>11 – 15 Guests</option>
+              <option>16 – 20 Guests</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us about your trip — dates, group size, special requests..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary full-width">Send Enquiry</button>
+          <p class="form-note">We typically respond within a few hours. For immediate assistance, call us directly.</p>
+        </form>
+        <div id="formSuccess" class="form-success hidden">
+          <div class="success-icon">✓</div>
+          <h3>Thank you!</h3>
+          <p>Your enquiry has been received. We'll get back to you shortly.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Map -->
+    <div class="map-wrap">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3893.7!2d75.9052699!3d11.7786371!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba5d9d2b1275223%3A0x8ed2480af766ec08!2sThe%20Shade%20Homestay!5e0!3m2!1sen!2sin!4v1"
+        width="100%"
+        height="400"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="The Shade Homestay location"
+      ></iframe>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#hero" class="nav-logo footer-logo">
+          <span class="logo-icon">🌿</span>
+          <span>The Shade Homestay</span>
+        </a>
+        <p>Your perfect getaway nestled in nature's lap — Wayanad, Kerala.</p>
+        <div class="footer-socials">
+          <a href="https://www.facebook.com/profile.php?id=61578858511634" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/the_shade_homestay" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://wa.me/918129600332" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#rooms">Accommodation</a></li>
+          <li><a href="#amenities">Amenities</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#experiences">Experiences</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <ul>
+          <li>Valat, Mananthavady</li>
+          <li>Kerala 670644, India</li>
+          <li><a href="tel:+918129600332">+91 8129 600332</a></li>
+          <li><a href="tel:+919544260681">+91 9544 260681</a></li>
+          <li><a href="mailto:info@theshadestay.com">info@theshadestay.com</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Book Now</h5>
+        <p>Check availability and book directly through Airbnb or call us.</p>
+        <a href="https://www.airbnb.co.in/h/shade" target="_blank" rel="noopener" class="btn-outline small">Book on Airbnb</a>
+        <a href="https://wa.me/918129600332" target="_blank" rel="noopener" class="btn-primary small mt-8">WhatsApp Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 The Shade Homestay. All rights reserved. · Valat, Mananthavady, Wayanad, Kerala</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/918129600332" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
